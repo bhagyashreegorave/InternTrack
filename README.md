@@ -142,3 +142,6 @@ This section will document 3–5 genuine Code0 activities, including:
 ## GitHub Repository
 https://github.com/bhagyashreegorave/InternTrack
 
+## Application Screenshot
+
+![InternTrack Dashboard](screenshots/InternTrack.png.png)
